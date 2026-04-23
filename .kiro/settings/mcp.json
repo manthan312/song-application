@@ -1,0 +1,39 @@
+{
+  "mcpServers": {
+    "neon": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-postgres",
+        "postgresql://neondb_owner:[YOUR_PASSWORD]@ep-rapid-block-ami0goqa-pooler.c-5.us-east-1.aws.neon.tech/neondb?sslmode=require&channel_binding=require"
+      ],
+      "disabled": false,
+      "autoApprove": []
+    },
+    "stitch": {
+      "command": "npx",
+      "args": [
+        "ts-node",
+        "C:\\Users\\Manthan\\tarkshastra\\stitch-ai-mcp\\src\\server.ts"
+      ],
+      "env": {
+        "API_KEY": "[YOUR_API_KEY]",
+        "BASE_URL": "https://api-demo.stitch-ai.co"
+      },
+      "disabled": false,
+      "autoApprove": []
+    }
+  },
+  "powers": {
+    "mcpServers": {
+      "power-firebase-firebase-local": {
+        "command": "npx",
+        "args": [
+          "-y",
+          "firebase-tools@latest",
+          "mcp"
+        ]
+      }
+    }
+  }
+}
